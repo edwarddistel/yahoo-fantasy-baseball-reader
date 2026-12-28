@@ -16,5 +16,5 @@
   "repository": { "type": "git", "url": "https://github.com/edwarddistel/yahoo-fantasy-baseball-reader" },
   "author": "Edward Distel",
   "license": "ISC",
-  "dependencies": { "fast-xml-parser": "^5.12.1" }
+  "dependencies": { "fast-xml-parser": "^5.12.2" }
 }
